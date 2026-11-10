@@ -1,0 +1,4 @@
+focus: "portable document context and change detection for Office files; agent accuracy and token cost"
+competitors: ["UpSlide", "Workiva"]
+ignore_paths: ["docs/**", "*.lock"]
+max_papers_per_month: 2
